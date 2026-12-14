@@ -22,17 +22,6 @@ My current work centers on:
 - game server administration, replay formats, and simulation tooling
 - practical AI tooling that stays observable and under the user's control
 
-## Selected projects
-
-| Project | What it does | Core stack |
-| --- | --- | --- |
-| [zgt](https://github.com/Codycody31/zgt) | M:N runtime for stackful, cooperatively scheduled tasks, with structured cancellation, synchronization, native networking, `std.Io`, and a versioned C ABI | Zig |
-| [gobullmq](https://github.com/Codycody31/gobullmq) | Redis-backed job queue pinned to BullMQ v4.12.2, allowing Go and Node.js processes to share queues and workers | Go, Redis, Lua |
-| [Squad Aegis](https://github.com/Codycody31/squad-aegis) | Control plane for multiple Squad servers with RBAC, RCON, audit trails, workflows, and an extensible plugin model | Go, Vue, Nix |
-| [squadreplay](https://github.com/Codycody31/squad-replay) | Library-first parser and CLI for Squad UE5 replay files, including typed JSON and binary bundle formats | Rust |
-| [tokr](https://github.com/Codycody31/tokr) | Local usage ledger for Codex and Claude Code that tracks models, tokens, sessions, and cost without copying conversation content | Rust, SQLite |
-| [nc-bfcc](https://github.com/Codycody31/nc-bfcc) | Brainfuck-to-x86-64 compiler written in NC Lang that emits statically linked ELF binaries directly | NC Lang, x86-64 |
-
 ## Elsewhere
 
 - [nproc.asm](https://github.com/Codycody31/nproc.asm), a GNU-compatible `nproc` implementation in Linux x86-64 assembly
